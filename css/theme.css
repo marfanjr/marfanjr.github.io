@@ -1,0 +1,18 @@
+/* Overrides para o tema escuro */
+
+[data-theme="dark"] {
+    --color-bg: #191919;
+    --color-bg-alt: #202020;
+    --color-text: #e8e6e1;
+    --color-text-muted: #9b9b9b;
+    --color-accent: #2f2f2f;
+    --color-border: #2f2f2f;
+}
+
+[data-theme="dark"] .theme-toggle__icon--light {
+    display: none;
+}
+
+[data-theme="dark"] .theme-toggle__icon--dark {
+    display: inline;
+}

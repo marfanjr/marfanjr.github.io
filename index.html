@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Marfan Fragoso — Desenvolvedor Full Stack especializado em Odoo. Trabalho remoto de Curitiba." />
+    <meta property="og:title" content="Marfan Fragoso — Desenvolvedor Full Stack" />
+    <meta property="og:description" content="Desenvolvedor Full Stack com 10+ anos de experiência, especializado em Odoo." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://marfanjr.github.io" />
+    <meta property="og:image" content="assets/img/profile.jpg" />
+    <title>Marfan Fragoso — Desenvolvedor Full Stack</title>
+    <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/theme.css" />
+</head>
+<body>
+
+<!-- ========== NAVEGAÇÃO ========== -->
+<header class="nav">
+    <div class="nav__container container">
+        <a href="#hero" class="nav__logo">MF</a>
+        <button class="nav__hamburger" aria-label="Abrir menu" aria-expanded="false">
+            <span class="nav__hamburger-line"></span>
+            <span class="nav__hamburger-line"></span>
+            <span class="nav__hamburger-line"></span>
+        </button>
+        <nav class="nav__menu" aria-label="Menu principal">
+            <ul class="nav__list">
+                <li class="nav__item"><a href="#about" class="nav__link">Sobre</a></li>
+                <li class="nav__item"><a href="#projects" class="nav__link">Projetos</a></li>
+                <li class="nav__item"><a href="#experience" class="nav__link">Experiência</a></li>
+                <li class="nav__item"><a href="#contact" class="nav__link">Contato</a></li>
+            </ul>
+            <button class="theme-toggle" aria-label="Alternar tema">
+                <span class="theme-toggle__icon theme-toggle__icon--light">☀️</span>
+                <span class="theme-toggle__icon theme-toggle__icon--dark">🌙</span>
+            </button>
+        </nav>
+    </div>
+</header>
+
+<main>
+
+    <!-- ========== HERO ========== -->
+    <section id="hero" class="hero">
+        <div class="hero__container container">
+            <img
+                    src="assets/img/profile.jpg"
+                    alt="Foto de perfil de Marfan Fragoso"
+                    class="hero__avatar"
+                    width="120"
+                    height="120"
+            />
+            <h1 class="hero__name">Marfan Fragoso</h1>
+            <p class="hero__title">Desenvolvedor Full Stack</p>
+            <p class="hero__bio">
+                Desenvolvedor Full Stack com 10+ anos de experiência, especializado em Odoo.
+                Trajetória que passou por IoT, hardware e fábricas de software.
+                Trabalho remoto de Curitiba. Pianista nas horas vagas.
+            </p>
+            <div class="hero__actions">
+                <a href="assets/cv-marfan-fragoso.pdf" class="btn btn--primary" download>Download CV</a>
+                <a href="#contact" class="btn btn--secondary">Contato</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SOBRE MIM ========== -->
+    <section id="about" class="about section reveal">
+        <div class="container">
+            <h2 class="section__title">Sobre mim</h2>
+            <p class="about__text">
+                Desenvolvedor Full Stack há mais de uma década. Nesse tempo, passei por bastante coisa:
+                softwares de gestão, vendas, marketing, sites, blogs, app de corridas, e uma startup de hardware
+                onde desenvolvemos um equipamento de irrigação do zero — firmware em C, backend em Rails,
+                dispositivos conversando via MQTT. Hoje trabalho remoto desenvolvendo módulos e customizações Odoo,
+                liderando um time distribuído pelo Brasil. Fora do trabalho, toco piano e sou um grande amante
+                da música brasileira.
+            </p>
+
+            <div class="about__skills">
+
+              <div class="skill-group">
+                <h3 class="skill-group__title">ERP & Backend</h3>
+                <div class="skill-group__badges">
+                  <span class="badge">Odoo</span>
+                  <span class="badge">Python</span>
+                  <span class="badge">Ruby on Rails</span>
+                  <span class="badge">PostgreSQL</span>
+                  <span class="badge">XML</span>
+                  <span class="badge">REST API</span>
+                </div>
+              </div>
+
+              <div class="skill-group">
+                <h3 class="skill-group__title">Frontend</h3>
+                <div class="skill-group__badges">
+                  <span class="badge">JavaScript</span>
+                  <span class="badge">HTML & CSS</span>
+                  <span class="badge">Sass</span>
+                  <span class="badge">QWeb</span>
+                </div>
+              </div>
+
+              <div class="skill-group">
+                <h3 class="skill-group__title">IoT & Embarcados</h3>
+                <div class="skill-group__badges">
+                  <span class="badge">C / C++</span>
+                  <span class="badge">ESP8266</span>
+                  <span class="badge">ESP32</span>
+                  <span class="badge">MQTT</span>
+                  <span class="badge">Firmware</span>
+                </div>
+              </div>
+
+              <div class="skill-group">
+                <h3 class="skill-group__title">Infraestrutura & Ferramentas</h3>
+                <div class="skill-group__badges">
+                  <span class="badge">Git</span>
+                  <span class="badge">Linux</span>
+                  <span class="badge">Docker</span>
+                  <span class="badge">Ansible</span>
+                  <span class="badge">GitHub</span>
+                </div>
+              </div>
+
+              <div class="skill-group">
+                <h3 class="skill-group__title">Liderança & Gestão</h3>
+                <div class="skill-group__badges">
+                  <span class="badge">Gestão de Times</span>
+                  <span class="badge">Code Review</span>
+                </div>
+              </div>
+
+            </div>
+        </div>
+    </section>
+
+<!--    &lt;!&ndash; ========== PROJETOS ========== &ndash;&gt;-->
+<!--    <section id="projects" class="projects section reveal">-->
+<!--        <div class="container">-->
+<!--            <h2 class="section__title">Projetos</h2>-->
+<!--            <div class="projects__grid">-->
+
+<!--                <article class="card">-->
+<!--                    <img src="assets/img/project-placeholder.png" alt="Projeto 1" class="card__image" />-->
+<!--                    <div class="card__body">-->
+<!--                        <h3 class="card__title">Nome do Projeto</h3>-->
+<!--                        <p class="card__description">Descrição breve do projeto e o problema que ele resolve.</p>-->
+<!--                        <div class="card__tags">-->
+<!--                            <span class="badge">Tecnologia</span>-->
+<!--                            <span class="badge">Tecnologia</span>-->
+<!--                        </div>-->
+<!--                        <div class="card__links">-->
+<!--                            <a href="#" class="card__link" target="_blank" rel="noopener">GitHub</a>-->
+<!--                            <a href="#" class="card__link" target="_blank" rel="noopener">Demo</a>-->
+<!--                        </div>-->
+<!--                    </div>-->
+<!--                </article>-->
+
+<!--                <article class="card">-->
+<!--                    <img src="assets/img/project-placeholder.png" alt="Projeto 2" class="card__image" />-->
+<!--                    <div class="card__body">-->
+<!--                        <h3 class="card__title">Nome do Projeto</h3>-->
+<!--                        <p class="card__description">Descrição breve do projeto e o problema que ele resolve.</p>-->
+<!--                        <div class="card__tags">-->
+<!--                            <span class="badge">Tecnologia</span>-->
+<!--                            <span class="badge">Tecnologia</span>-->
+<!--                        </div>-->
+<!--                        <div class="card__links">-->
+<!--                            <a href="#" class="card__link" target="_blank" rel="noopener">GitHub</a>-->
+<!--                            <a href="#" class="card__link" target="_blank" rel="noopener">Demo</a>-->
+<!--                        </div>-->
+<!--                    </div>-->
+<!--                </article>-->
+
+<!--                <article class="card">-->
+<!--                    <img src="assets/img/project-placeholder.png" alt="Projeto 3" class="card__image" />-->
+<!--                    <div class="card__body">-->
+<!--                        <h3 class="card__title">Nome do Projeto</h3>-->
+<!--                        <p class="card__description">Descrição breve do projeto e o problema que ele resolve.</p>-->
+<!--                        <div class="card__tags">-->
+<!--                            <span class="badge">Tecnologia</span>-->
+<!--                            <span class="badge">Tecnologia</span>-->
+<!--                        </div>-->
+<!--                        <div class="card__links">-->
+<!--                            <a href="#" class="card__link" target="_blank" rel="noopener">GitHub</a>-->
+<!--                            <a href="#" class="card__link" target="_blank" rel="noopener">Demo</a>-->
+<!--                        </div>-->
+<!--                    </div>-->
+<!--                </article>-->
+
+<!--            </div>-->
+<!--        </div>-->
+<!--    </section>-->
+
+    <!-- ========== EXPERIÊNCIA ========== -->
+    <section id="experience" class="experience section reveal">
+        <div class="container">
+            <h2 class="section__title">Experiência</h2>
+            <ol class="timeline">
+
+                <li class="timeline__item">
+                    <span class="timeline__date">2024 — atual</span>
+                    <h3 class="timeline__role">Desenvolvedor Odoo</h3>
+                    <p class="timeline__company">Prestação de serviços — Remoto (RJ)</p>
+                    <p class="timeline__description">Desenvolvimento de módulos e customizações Odoo. Liderança de time distribuído.</p>
+                </li>
+
+                <li class="timeline__item">
+                    <span class="timeline__date">2016 — 2024</span>
+                    <h3 class="timeline__role">Co-fundador & Desenvolvedor</h3>
+                    <p class="timeline__company">Favo Tecnologia — Curitiba, PR</p>
+                    <p class="timeline__description">Startup de hardware para automação de irrigação. Desenvolvimento full stack: firmware em C/C++, backend em Rails, comunicação via MQTT.</p>
+                </li>
+
+                <li class="timeline__item">
+                    <span class="timeline__date">2014 — 2016</span>
+                    <h3 class="timeline__role">Desenvolvedor Full Stack</h3>
+                    <p class="timeline__company">Fábrica de Software</p>
+                    <p class="timeline__description">Desenvolvimento e manutenção de softwares de gestão, vendas, marketing, clínica odontológica e app de corridas.</p>
+                </li>
+
+            </ol>
+        </div>
+    </section>
+
+    <!-- ========== CONTATO ========== -->
+    <section id="contact" class="contact section reveal">
+        <div class="container">
+            <h2 class="section__title">Contato</h2>
+            <ul class="contact__list">
+                <li class="contact__item">
+                    <a href="mailto:marfan@favotecnologia.com.br" class="contact__link">
+                        marfan@favotecnologia.com.br
+                    </a>
+                </li>
+                <li class="contact__item">
+                    <a href="https://www.linkedin.com/in/marfan-fragoso-aab97366" class="contact__link" target="_blank" rel="noopener">
+                        LinkedIn
+                    </a>
+                </li>
+                <li class="contact__item">
+                    <a href="https://github.com/marfanjr" class="contact__link" target="_blank" rel="noopener">
+                        GitHub
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+</main>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer">
+    <div class="container">
+        <p class="footer__text">© 2025 Marfan Fragoso</p>
+    </div>
+</footer>
+
+<script src="js/theme.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/scroll.js"></script>
+</body>
+</html>
